@@ -1,0 +1,17 @@
+# Build output (published under Releases instead)
+*.exe
+
+# Older versions kept locally
+/backup/
+
+# Local files
+*.tmp
+*.user
+.vs/
+.vscode/
+.claude/
+Thumbs.db
+desktop.ini
+
+# Tests, kept locally
+/tests/
